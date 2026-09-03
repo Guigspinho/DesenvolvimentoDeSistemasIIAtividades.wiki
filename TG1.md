@@ -36,3 +36,10 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 
 **Utilizar o código de pontos:** O cidadão entra no site ou aplicativo e insere os seus dados para cadastro/login. O sistema de ganho de pontos valida os dados. O cidadão resgata o código disponibilizado pelo totem do ponto de coleta. O sistema de ganho de pontos valida o código e retorna os pontos para a conta do usuário.
 
+### Sistema do ponto de coleta 
+
+**Validar coleta:** Um cidadão passa todos os itens no totem. O sistema retorna a validação do processo, a opção de imprimir código de pontos
+
+**Imprimir código de pontos:** O cidadão clica na opção imprimir código de pontos. O sistema retorna a impressão da nota fiscal contendo os pontos ganhos pelos itens depositados.
+
+
