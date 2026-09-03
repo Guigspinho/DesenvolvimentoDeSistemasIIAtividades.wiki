@@ -42,4 +42,8 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 
 **Imprimir código de pontos:** O cidadão clica na opção imprimir código de pontos. O sistema retorna a impressão da nota fiscal contendo os pontos ganhos pelos itens depositados.
 
+### Funcionário responsável pelo ponto de coleta
 
+**Buscar coleta:** O funcionário responsável pelo ponto de coleta verifica os registros de descarte realizados nos totens. Totens respondem mostrando os registros
+
+**Confirmar coleta:** Funcionário pega os itens. O funcionário confirma no sistema que os materiais registrados nos pontos de coletas foram recolhidos
