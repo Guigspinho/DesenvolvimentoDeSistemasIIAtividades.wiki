@@ -1,0 +1,38 @@
+# Cenário de Negócio/Concepção
+
+## O problema ou oportunidade percebida:
+O problema observado foi em tese a questão do descarte errôneo de objetos recicláveis em locais inapropriados.
+
+## A razão ou justificativa para esta demanda:
+A demanda surge porque muitas pessoas querem reciclar, mas não sabem onde fica os pontos de coleta. A falta dessas informações dificulta o descarte correto, reduz a participação da população e faz com que materiais recicláveis sejam enviados ao lixo comum. Portanto, vimos que era necessário desenvolver um sistema que centralize e facilite o acesso a essas informações, incentivando a reciclagem e contribuindo para a preservação ambiental da cidade.
+
+## A descrição sucinta do produto de software que será produzido:
+O nosso produto de software tem como objetivo resolver essa problemática em torno da má gestão e controle da coleta de recicláveis. Teremos pontos de coleta espalhados pela cidade de São Paulo, neles haverá um sistema de validação e contagem de pontos onde o cliente irá passar o código de barra de cada produto e colocar acima da balança (semelhante ao autoatendimento em mercados), e a partir disso, confirmar e realizar o descarte, recebendo em troca um código impresso com o seu saldo de pontos. Esse código é utilizado e validado em um sistema online (site ou aplicativo, onde o cliente já vai estar devidamente cadastrado e logado) e receberá pontos virtuais para trocar por vale-presentes, descontos e outros produtos em lojas parceiras. 
+
+## Identifique os clientes, usuários e demais envolvidos/impactados com o produto:
+Cidadãos comuns de São Paulo, funcionário responsável pelos pontos de coleta, sistema do ponto de coleta, sistema de ganho de pontos.
+
+## Identifique os principais critérios de qualidade para o produto:
+-  Mapa para localizar o ponto de coleta mais próximo do usuário, retornando de forma rápida e precisa a distância e localização dos pontos próximos.
+- Realizar a validação de cada produto a partir do seu código de barra e peso de forma precisa
+
+# Modelo de caso de uso
+
+## Identificar casos de uso de negócio por ator (cumprir metas do usuário):
+Cidadão comum SP: Inserir produto reciclável; Concluir descarte; Utilizar o código de pontos.
+
+Funcionário Responsável pelo ponto de coleta: Buscar coleta; Confirmar coleta.
+
+Sistema do ponto de coleta: Validar coleta; Imprimir código de pontos.
+
+Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
+
+## Descrever os casos de uso de forma resumida:
+
+### Cidadão Comum SP
+**Inserir produto reciclável:** Um cidadão chega em um ponto de coleta com itens recicláveis para descarte. O sistema de ponto de coleta inicia. O cidadão insere os produtos no totem.
+
+**Concluir descarte:** Um cidadão insere os produtos no totem. O sistema do ponto de coleta registra e valida cada item inserido. O cidadão confirma a inserção de todos os itens. O sistema de ponto de coleta valida o descarte. O cidadão clica em concluir o descarte.
+
+**Utilizar o código de pontos:** O cidadão entra no site ou aplicativo e insere os seus dados para cadastro/login. O sistema de ganho de pontos valida os dados. O cidadão resgata o código disponibilizado pelo totem do ponto de coleta. O sistema de ganho de pontos valida o código e retorna os pontos para a conta do usuário.
+
