@@ -47,3 +47,9 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 **Buscar coleta:** O funcionário responsável pelo ponto de coleta verifica os registros de descarte realizados nos totens. Totens respondem mostrando os registros
 
 **Confirmar coleta:** Funcionário pega os itens. O funcionário confirma no sistema que os materiais registrados nos pontos de coletas foram recolhidos
+
+### Sistema de ganho de pontos
+**Verifica os materiais:** O sistema confere o tipo e a quantidade de materiais entregues.
+**Registra a entrega:** O sistema informa os materiais recebidos e identifica a conta do cidadão.
+**Adiciona os pontos:** Sistema calcula a pontuação conforme o tipo e a quantidade de materiais recicláveis entregues e adiciona a pontuação no saldo do cidadão
+**Confirma o ganho:** O sistema informa ao cidadão que os pontos foram recebidos e permite que ele consulte seu saldo para usar em futuros benefícios.
