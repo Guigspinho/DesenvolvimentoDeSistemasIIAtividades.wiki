@@ -107,3 +107,7 @@ Exemplo: falha na leitura do código de barras.
 | 2. O cidadão passa o produto novamente. | |
 | | 3. O sistema registra o produto após uma nova leitura. |
 | 4. O cidadão confirma a inserção.
+
+
+
+![alt](url)
