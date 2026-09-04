@@ -110,4 +110,4 @@ Exemplo: falha na leitura do código de barras.
 
 
 
-![alt](url)
+![SISTEMA_DE_COLETA](url)
