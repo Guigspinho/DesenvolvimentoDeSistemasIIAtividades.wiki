@@ -56,3 +56,46 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 **Adiciona os pontos:** Sistema calcula a pontuação conforme o tipo e a quantidade de materiais recicláveis entregues e adiciona a pontuação no saldo do cidadão
 
 **Confirma o ganho:** O sistema informa ao cidadão que os pontos foram recebidos e permite que ele consulte seu saldo para usar em futuros benefícios.
+
+# Especificação de Caso de Uso
+
+| Campo | Descrição |
+| --- | --- |
+| **Identificador** | Cidadão comum SP |
+| **Nome** | Concluir descarte |
+| **Atores** | Principal: cidadão |
+| **Sumário** | Após inserir os produtos, cada produto é registrado e validado no totem. Com isso, o cidadão confirma a inserção e a coleta é validada, concluindo o descarte. |
+| **Pré-condição** | Ter realizado o descarte correto dos itens reciclados e o sistema ter verificado os produtos. |
+| **Pós-condição** | O sistema validou os itens e o cidadão confirmou o descarte. |
+| **Pontos de inclusão** | Não informado. |
+| **Pontos de extensão** | Não informado. |
+
+## Fluxo principal
+
+| Ações do ator | Ações do sistema |
+| --- | --- |
+| 1. O cidadão insere os produtos no totem. | |
+| | 2. O sistema registra e valida cada item inserido. |
+| 3. O cidadão confirma a inserção dos itens. | |
+| | 4. O sistema coleta e valida o descarte. |
+| 5. O cidadão conclui o descarte. | |
+
+## Fluxo alternativo: 5a. Cidadão insere produto no lugar errado
+
+| Ações do ator | Ações do sistema |
+| --- | --- |
+| 1. O cidadão descarta o produto no local errado. | |
+| | 2. O sistema registra, mas não valida o produto, pois ele está no local errado. |
+| | 3. O sistema ejeta o produto para o descarte correto. |
+| 4. O cidadão descarta o produto corretamente. | |
+
+## Fluxo de exceção: 4a. O totem não consegue identificar o produto
+
+Exemplo: falha na leitura do código de barras.
+
+| Ações do ator | Ações do sistema |
+| --- | --- |
+| | 1. O sistema informa que não consegue identificar o produto e pede para o cidadão passá-lo novamente. |
+| 2. O cidadão passa o produto novamente. | |
+| | 3. O sistema registra o produto após uma nova leitura. |
+| 4. O cidadão confirma a inserção.
