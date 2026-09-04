@@ -110,4 +110,5 @@ Exemplo: falha na leitura do código de barras.
 
 
 
-![SISTEMA_DE_COLETA](imagem.jpg)
+<img width="1193" height="692" alt="SISTEMA_DE_COLETA" src="https://github.com/user-attachments/assets/d9c38089-8b01-4bab-86d0-a04fb5428d43" />
+
