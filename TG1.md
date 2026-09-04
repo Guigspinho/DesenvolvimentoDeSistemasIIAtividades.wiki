@@ -61,7 +61,8 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 **Consultar recompensas:** O cidadão acessa o aplicativo e visualiza opções como descontos em mercados, cupons em restaurantes, vale-presentes, brindes e produtos de lojas parceiras.
 
 **Resgatar recompensa:** O cidadão escolhe uma recompensa. O sistema verifica se há pontos suficientes, desconta os pontos e gera um cupom ou código.
-Utilizar recompensa: O cidadão apresenta o código na loja parceira, que valida o cupom e aplica o desconto ou entrega o benefício.
+
+**Utilizar recompensa:** O cidadão apresenta o código na loja parceira, que valida o cupom e aplica o desconto ou entrega o benefício.
 
 
 # Especificação de Caso de Uso
