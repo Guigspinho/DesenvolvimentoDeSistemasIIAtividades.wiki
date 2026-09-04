@@ -50,6 +50,9 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 
 ### Sistema de ganho de pontos
 **Verifica os materiais:** O sistema confere o tipo e a quantidade de materiais entregues.
+
 **Registra a entrega:** O sistema informa os materiais recebidos e identifica a conta do cidadão.
+
 **Adiciona os pontos:** Sistema calcula a pontuação conforme o tipo e a quantidade de materiais recicláveis entregues e adiciona a pontuação no saldo do cidadão
+
 **Confirma o ganho:** O sistema informa ao cidadão que os pontos foram recebidos e permite que ele consulte seu saldo para usar em futuros benefícios.
