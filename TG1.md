@@ -75,8 +75,8 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 | **Sumário** | Após inserir os produtos, cada produto é registrado e validado no totem. Com isso, o cidadão confirma a inserção e a coleta é validada, concluindo o descarte. |
 | **Pré-condição** | Ter realizado o descarte correto dos itens reciclados e o sistema ter verificado os produtos. |
 | **Pós-condição** | O sistema validou os itens e o cidadão confirmou o descarte. |
-| **Pontos de inclusão** | Não informado. |
-| **Pontos de extensão** | Não informado. |
+| **Pontos de inclusão** | Verifica Materiais |
+| **Pontos de extensão** | Imprimir código de pontos |
 
 ## Fluxo principal
 
