@@ -110,4 +110,4 @@ Exemplo: falha na leitura do código de barras.
 
 
 
-![SISTEMA DE COLETA](SISTEMA_DE_COLETA.jpg)
+![SISTEMA DE COLETA](DesenvolvimentoDeSistemasIIAtividades/SISTEMA_DE_COLETA.jpg)
