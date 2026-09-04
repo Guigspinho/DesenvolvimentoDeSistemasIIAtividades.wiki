@@ -1,20 +1,20 @@
 # Cenário de Negócio/Concepção
 
 ## O problema ou oportunidade percebida:
-O problema observado foi em tese a questão do descarte errôneo de objetos recicláveis em locais inapropriados.
+O problema observado foi a questão do descarte errôneo de objetos recicláveis em locais inapropriados.
 
 ## A razão ou justificativa para esta demanda:
 A demanda surge porque muitas pessoas querem reciclar, mas não sabem onde ficam os pontos de coleta. A falta dessas informações dificulta o descarte correto, reduz a participação da população e faz com que materiais recicláveis sejam enviados ao lixo comum. Portanto, vimos que era necessário desenvolver um sistema que centralize e facilite o acesso a essas informações, incentivando a reciclagem e contribuindo para a preservação ambiental da cidade.
 
 ## A descrição sucinta do produto de software que será produzido:
-O nosso produto de software tem como objetivo resolver essa problemática em torno da má gestão e controle da coleta de recicláveis. Teremos pontos de coleta espalhados pela cidade de São Paulo, neles haverá um sistema de validação e contagem de pontos onde o cliente irá passar o código de barra de cada produto e colocar acima da balança (semelhante ao autoatendimento em mercados), e a partir disso, confirmar e realizar o descarte, recebendo em troca um código impresso com o seu saldo de pontos. Esse código é utilizado e validado em um sistema online (site ou aplicativo, onde o cliente já vai estar devidamente cadastrado e logado) e receberá pontos virtuais para trocar por vale-presentes, descontos e outros produtos em lojas parceiras. 
+O nosso produto de software tem como objetivo resolver essa problemática em torno da má gestão e controle da coleta de recicláveis. Teremos pontos de coleta espalhados pela cidade de São Paulo, neles haverá um sistema de validação e contagem de pontos onde o cliente irá passar o código de barras de cada produto e colocar acima da balança (semelhante ao autoatendimento em mercados), e a partir disso, confirmar e realizar o descarte, recebendo em troca um código impresso com o seu saldo de pontos. Esse código é utilizado e validado em um sistema online (site ou aplicativo, onde o cliente já vai estar devidamente cadastrado e logado) e receberá pontos virtuais para trocar por vales-presente, descontos e outros produtos em lojas parceiras. 
 
 ## Identifique os clientes, usuários e demais envolvidos/impactados com o produto:
 Cidadãos comuns de São Paulo, funcionário responsável pelos pontos de coleta, sistema do ponto de coleta, sistema de ganho de pontos.
 
 ## Identifique os principais critérios de qualidade para o produto:
 -  Mapa para localizar o ponto de coleta mais próximo do usuário, retornando de forma rápida e precisa a distância e localização dos pontos próximos.
-- Realizar a validação de cada produto a partir do seu código de barra e peso de forma precisa
+- Realizar a validação de cada produto a partir do seu código de barras e peso de forma precisa
 
 # Modelo de caso de uso
 
@@ -30,11 +30,11 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 ## Descrever os casos de uso de forma resumida:
 
 ### Cidadão Comum SP
-**Inserir produto reciclável:** Um cidadão chega em um ponto de coleta com itens recicláveis para descarte. O sistema de ponto de coleta inicia. O cidadão insere os produtos no totem.
+**Inserir produto reciclável:** Um cidadão chega a um ponto de coleta com itens recicláveis para descarte. O sistema do ponto de coleta inicia. O cidadão insere os produtos no totem.
 
-**Concluir descarte:** Um cidadão insere os produtos no totem. O sistema do ponto de coleta registra e valida cada item inserido. O cidadão confirma a inserção de todos os itens. O sistema de ponto de coleta valida o descarte. O cidadão clica em concluir o descarte.
+**Concluir descarte:** Um cidadão insere os produtos no totem. O sistema do ponto de coleta registra e valida cada item inserido. O cidadão confirma a inserção de todos os itens. O sistema do ponto de coleta valida o descarte. O cidadão clica em concluir o descarte.
 
-**Utilizar o código de pontos:** O cidadão entra no site ou aplicativo e insere os seus dados para cadastro/login. O sistema de ganho de pontos valida os dados. O cidadão resgata o código disponibilizado pelo totem do ponto de coleta. O sistema de ganho de pontos valida o código e retorna os pontos para a conta do usuário.
+**Utilizar o código de pontos:** O cidadão entra no site ou aplicativo e insere os seus dados para cadastro ou login. O sistema de ganho de pontos valida os dados. O cidadão resgata o código disponibilizado pelo totem do ponto de coleta. O sistema de ganho de pontos valida o código e retorna os pontos para a conta do usuário.
 
 ### Sistema do ponto de coleta 
 
@@ -44,16 +44,16 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 
 ### Funcionário responsável pelo ponto de coleta
 
-**Buscar coleta:** O funcionário responsável pelo ponto de coleta verifica os registros de descarte realizados nos totens. Totens respondem mostrando os registros
+**Buscar coleta:** O funcionário responsável pelo ponto de coleta verifica os registros de descarte realizados nos totens. O sistema exibe os registros
 
-**Confirmar coleta:** Funcionário pega os itens. O funcionário confirma no sistema que os materiais registrados nos pontos de coletas foram recolhidos
+**Confirmar coleta:** Funcionário recolhe os itens. O funcionário confirma no sistema que os materiais registrados nos pontos de coleta foram recolhidos
 
 ### Sistema de ganho de pontos
 **Verifica os materiais:** O sistema confere o tipo e a quantidade de materiais entregues.
 
 **Registra a entrega:** O sistema informa os materiais recebidos e identifica a conta do cidadão.
 
-**Adiciona os pontos:** Sistema calcula a pontuação conforme o tipo e a quantidade de materiais recicláveis entregues e adiciona a pontuação no saldo do cidadão
+**Adiciona os pontos:** O sistema calcula a pontuação conforme o tipo e a quantidade de materiais recicláveis entregues e adiciona a pontuação ao saldo do cidadão
 
 **Confirma o ganho:** O sistema informa ao cidadão que os pontos foram recebidos e permite que ele consulte seu saldo para usar em futuros benefícios.
 
@@ -73,7 +73,7 @@ Sistema de ganho de pontos: Adicionar pontos na conta; Resgatar recompensa.
 | **Nome** | Concluir descarte |
 | **Atores** | Principal: cidadão |
 | **Sumário** | Após inserir os produtos, cada produto é registrado e validado no totem. Com isso, o cidadão confirma a inserção e a coleta é validada, concluindo o descarte. |
-| **Pré-condição** | Ter realizado o descarte correto dos itens reciclados e o sistema ter verificado os produtos. |
+| **Pré-condição** | Ter realizado o descarte correto dos itens recicláveis e o sistema ter verificado os produtos. |
 | **Pós-condição** | O sistema validou os itens e o cidadão confirmou o descarte. |
 | **Pontos de inclusão** | Verifica Materiais |
 | **Pontos de extensão** | Imprimir código de pontos |
