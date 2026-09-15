@@ -109,7 +109,8 @@ Exemplo: falha na leitura do código de barras.
 | 4. O cidadão confirma a inserção.
 
 
+<img width="1204" height="692" alt="SISTEMA_DE_COLETA (1)" src="https://github.com/user-attachments/assets/03b51e04-2ba0-4286-ba51-fa7dc4c4647a" />
 
-![SISTEMA_COLETA](https://github.com/user-attachments/assets/d9c38089-8b01-4bab-86d0-a04fb5428d43)
+
 
 
