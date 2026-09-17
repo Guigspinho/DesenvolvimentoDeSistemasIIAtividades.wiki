@@ -12,3 +12,9 @@ Por mais que muitos pontos fossem semelhantes ao nosso, ainda era necessário al
 
 ## Prototipação:
 
+## Telas de sistema de coletas 
+<img width="1195" height="835" alt="Captura de tela 2026-09-17 175715" src="https://github.com/user-attachments/assets/981105cc-8ff8-4215-af0d-b69715ad506f" />
+<img width="1196" height="841" alt="Captura de tela 2026-09-17 180752" src="https://github.com/user-attachments/assets/7f5006c1-a2a5-4197-bab3-c19dc22ae7fc" />
+<img width="1197" height="825" alt="Captura de tela 2026-09-17 180810" src="https://github.com/user-attachments/assets/96127b8a-b55c-4611-82df-e6720de55e0b" />
+<img width="1193" height="837" alt="Captura de tela 2026-09-17 180824" src="https://github.com/user-attachments/assets/7ed74d02-cde2-4301-b9c8-ecac75c940b1" />
+
