@@ -16,6 +16,10 @@ Por mais que muitos pontos fossem semelhantes ao nosso, ainda era necessário al
 Link para o Protótipo Interativo:
 https://www.figma.com/proto/JfXyDyluWGQI8B2hbCteY2/Sem-t%C3%ADtulo?node-id=1-2&p=f&t=EWiAQQMCINhlVGDX-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2
 
+### Sistema de Coleta
+Link para o Protótipo Interativo:
+https://www.figma.com/proto/JkRqGomyayvykHBS1cDnUR/tela_coleta?node-id=1-4&p=f&t=eM1BHOFy5YEBNP7d-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3
+
 #### Login
 <img width="864" height="615" alt="image" src="https://github.com/user-attachments/assets/74b90bf5-34a4-468c-9f00-d909ccc9565e" />
 
@@ -85,6 +89,6 @@ Tela em que o sistema consulta o banco de dados e valida cada um dos produtos re
 
 ### Impressão 
 
-Tela em que finalizado o processo, aparece a quantidade de produtos confirmados e a quantidade de pontos ganhos.
 <img width="1193" height="837" alt="Captura de tela 2026-09-17 180824" src="https://github.com/user-attachments/assets/7ed74d02-cde2-4301-b9c8-ecac75c940b1" />
 
+Tela em que finalizado o processo, aparece a quantidade de produtos confirmados e a quantidade de pontos ganhos.
