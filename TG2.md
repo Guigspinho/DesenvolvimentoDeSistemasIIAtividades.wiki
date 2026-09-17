@@ -66,3 +66,25 @@ Página para o resgate do código que o totem do ponto de coleta imprime, com o 
 
 Após a validação do código, é apresentada uma confirmação de que o código foi resgatado com sucesso e a quantidade de pontos que foi obtida
 
+### SISTEMA DO TOTEM DE COLETA
+
+### Homepage
+<img width="1195" height="835" alt="Captura de tela 2026-09-17 175715" src="https://github.com/user-attachments/assets/981105cc-8ff8-4215-af0d-b69715ad506f" />
+
+Tela inicial de acesso ao processamento de produtos descartáveis
+
+### Tela de processamento
+<img width="1196" height="841" alt="Captura de tela 2026-09-17 180752" src="https://github.com/user-attachments/assets/7f5006c1-a2a5-4197-bab3-c19dc22ae7fc" />
+
+Tela em que o usuário irá passar o código de barras dos produtos, um por vez, e o sistema irá registrando os nomes e tipos na tela até o usuário clicar em finalizar
+
+### Validação
+<img width="1197" height="825" alt="Captura de tela 2026-09-17 180810" src="https://github.com/user-attachments/assets/96127b8a-b55c-4611-82df-e6720de55e0b" />
+
+Tela em que o sistema consulta o banco de dados e valida cada um dos produtos registrados. Ao validar aparece o botão imprimir pontos
+
+### Impressão 
+
+Tela em que finalizado o processo, aparece a quantidade de produtos confirmados e a quantidade de pontos ganhos.
+<img width="1193" height="837" alt="Captura de tela 2026-09-17 180824" src="https://github.com/user-attachments/assets/7ed74d02-cde2-4301-b9c8-ecac75c940b1" />
+
