@@ -20,6 +20,8 @@ https://www.figma.com/proto/JfXyDyluWGQI8B2hbCteY2/Sem-t%C3%ADtulo?node-id=1-2&p
 Link para o Protótipo Interativo:
 https://www.figma.com/proto/JkRqGomyayvykHBS1cDnUR/tela_coleta?node-id=1-4&p=f&t=eM1BHOFy5YEBNP7d-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3
 
+### Sistema de Pontos
+
 #### Login
 <img width="864" height="615" alt="image" src="https://github.com/user-attachments/assets/74b90bf5-34a4-468c-9f00-d909ccc9565e" />
 
@@ -72,7 +74,7 @@ Após a validação do código, é apresentada uma confirmação de que o códig
 
 ### SISTEMA DO TOTEM DE COLETA
 
-### Homepage
+#### Homepage
 <img width="1195" height="835" alt="Captura de tela 2026-09-17 175715" src="https://github.com/user-attachments/assets/981105cc-8ff8-4215-af0d-b69715ad506f" />
 
 Tela inicial de acesso ao processamento de produtos descartáveis
@@ -82,12 +84,12 @@ Tela inicial de acesso ao processamento de produtos descartáveis
 
 Tela em que o usuário irá passar o código de barras dos produtos, um por vez, e o sistema irá registrando os nomes e tipos na tela até o usuário clicar em finalizar
 
-### Validação
+#### Validação
 <img width="1197" height="825" alt="Captura de tela 2026-09-17 180810" src="https://github.com/user-attachments/assets/96127b8a-b55c-4611-82df-e6720de55e0b" />
 
 Tela em que o sistema consulta o banco de dados e valida cada um dos produtos registrados. Ao validar aparece o botão imprimir pontos
 
-### Impressão 
+#### Impressão 
 
 <img width="1193" height="837" alt="Captura de tela 2026-09-17 180824" src="https://github.com/user-attachments/assets/7ed74d02-cde2-4301-b9c8-ecac75c940b1" />
 
