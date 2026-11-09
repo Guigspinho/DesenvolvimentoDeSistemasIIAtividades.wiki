@@ -19,10 +19,10 @@ O funcionário registra o evento de coleta (data, hora, status) sobre um ponto d
 Trocar pontos por recompensa exige verificar o saldo e debitá-lo. O GerenciadorRecompensas faz isso pela interface, sem mexer diretamente nos dados de pontos (DIP).
 
 ### 5. GerenciamentoDescarte → GerenciadorProdutos (ICatalogoMateriais)
-O GerenciamentoDescarte está conectado ao GerenciadorProdutos porque, ao registrar um item reciclável, precisa verificar se o tipo de material é aceito e qual sua pontuação base. Essas informações pertencem ao catálogo de materiais mantido pelo GerenciadorProdutos, e o descarte as obtém pela interface ICatalogoMateriais. Essa separação evita duplicar a lista de materiais (SRP), permite incluir novos materiais sem alterar o descarte (OCP) e faz com que o descarte dependa de uma abstração e não de uma implementação concreta (ISP).
+O GerenciamentoDescarte está conectado ao GerenciadorProdutos porque, ao registrar um item reciclável, precisa verificar se o tipo de material é aceito e qual sua pontuação base. Essas informações pertencem ao catálogo de materiais mantido pelo GerenciadorProdutos, e o descarte as obtém pela interface ICatalogoMateriais. Essa separação evita duplicar a lista de materiais (SRP), permite incluir novos materiais sem alterar o descarte (OCP) e faz com que o descarte dependa de uma abstração e não de uma implementação concreta (DIP).
 
-### 5. GerenciadorColeta, GerenciadorRecompensas e GerenciadorProdutos → GerenciadorPersistencia (IPersistencia)
+### 6. GerenciadorColeta, GerenciadorRecompensas e GerenciadorProdutos → GerenciadorPersistencia (IPersistencia)
 Todos esses componentes guardam dados. Em vez de cada um falar com o banco, todos passam pelo GerenciadorPersistencia, que concentra o acesso. As regras de negócio não ficam misturadas com consultas e comandos de banco (SRP), e dependem de uma interface genérica de persistência (DIP). O Totem fica de fora porque só delega.
 
-### 6. GerenciadorPersistencia → SGBD (IBancoDeDados)
+### 7. GerenciadorPersistencia → SGBD (IBancoDeDados)
 O GerenciadorPersistencia traduz as operações de negócio em operações do banco. O SGBD é o armazenamento em si. Com essa separação, trocar de banco (por exemplo, MySQL por PostgreSQL) mexe só no GerenciadorPersistencia e o resto do sistema não percebe (OCP e DIP).
